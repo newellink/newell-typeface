@@ -57,7 +57,7 @@ def _char(glyph_def):
 
 
 def block_count():
-    return f"<span><b>v0.1.1-alpha</b></span>\n        <span>{len(GLYPHS)} glyphs</span>"
+    return f"<span><b>v0.2.0-alpha</b></span>\n        <span>{len(GLYPHS)} glyphs</span>"
 
 
 def _cells(glyph_defs, cls):
